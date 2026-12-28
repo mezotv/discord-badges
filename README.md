@@ -151,7 +151,7 @@ A leveled badge earned by throwing Orbs into The Void. Currently rolling out to 
 | Nebula | <img src="/assets/orb-void/nebula.svg" href="https://cdn.discordapp.com/assets/content/7740cdb7e58cf441911630d0e4c3988e0d85b52a7a8d7e2f4f178ca6e3f5a340.svg"> | Throw a total of 100,000 Orb into The Void |
 | Magnetar | <img src="/assets/orb-void/magnetar.svg" href="https://cdn.discordapp.com/assets/content/d84a2cdc598b3172bf9bc18d16a566bc3cd7b3d0b5b7dcf981ffaf63e0e08870.svg"> | Throw a total of 200,000 Orb into The Void |
 | Supernova | <img src="/assets/orb-void/supernova.svg" href="https://cdn.discordapp.com/assets/content/6cccf2813576e5fd4be7e11bfd388377aac44b6925cb1237c7c546f91782eb83.svg"> | Throw a total of 350,000 Orb into The Void |
-| Quasar | <img src="/assets/orb-void/quasar.svg" href="https://cdn.discordapp.com/assets/content/9da857d5fcba3c98fc10ac51f5be43bb6f8a33e6738d3739568c4e1f15498a6d.svg"> | Throw a total of 500,000+ Orb into The Void |
+| Quasar | <img src="/assets/orb-void/quasar.svg" href="https://cdn.discordapp.com/assets/content/9da857d5fcba3c98fc10ac51f5be43bb6f8a33e6738d3739568c4e1f15498a6d.svg"> | Throw a total of 500,000 Orb into The Void |
 
 ## Nitro Subscription Tiers  
 
