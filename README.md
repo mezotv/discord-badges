@@ -138,7 +138,7 @@ A leveled badge earned by playing detectable PC games with Discord open, levelin
 
 ## Orb Void Badges
 
-A leveled badge earned by throwing Orbs into The Void.
+A leveled badge earned by throwing Orbs into The Void. Currently rolling out to users.
 
 | Title | Badge | Earned by |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
