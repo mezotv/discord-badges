@@ -15,6 +15,7 @@ Discord badges are epic-looking achievements to make your profile look cool. The
   - [Streaming Badges](#streaming-badges)
   - [Game Time Badges](#game-time-badges)
   - [Game Variety Badges](#game-variety-badges)
+  - [Orb Void Badges](#orb-void-badges)
   - [Nitro Subscription Tiers](#nitro-subscription-tiers)
   - [Nitro Boost Tiers](#nitro-boost-tiers)
 - [Server Badges](#server-badges)
@@ -134,6 +135,23 @@ A leveled badge earned by playing detectable PC games with Discord open, levelin
 | Maverick | <img src="/assets/game-variety/maverick.svg" href="https://cdn.discordapp.com/assets/content/6fc242e9e8259c471a5e4599cd09af5476e622a572ff235883173913bf506103.svg"> | Play 60 detectable PC games with Discord open |
 | Polymath | <img src="/assets/game-variety/polymath.svg" href="https://cdn.discordapp.com/assets/content/be9a4d119b8e0d7fc1df7e5a12081332637cb9c978a90377cb9c930500b2fbe6.svg"> | Play 80 detectable PC games with Discord open |
 | Universalist | <img src="/assets/game-variety/universalist.svg" href="https://cdn.discordapp.com/assets/content/fcc34d343451505c642f3397cec2669a2de3a4a410fb968f794b3a1a0dcd1728.svg"> | Play 100+ detectable PC games with Discord open |
+
+## Orb Void Badges
+
+A leveled badge earned by throwing Orbs into The Void.
+
+| Title | Badge | Earned by |
+| ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Eclipse | <img src="/assets/orb-void/eclipse.svg" href="https://cdn.discordapp.com/assets/content/245254324ed396cba104b95281717ff3bcdb1da8a1f2f0c60f52a20ad9a7fa2f.svg"> | Throw a total of 1 Orb into The Void |
+| Meteorite | <img src="/assets/orb-void/meteorite.svg" href="https://cdn.discordapp.com/assets/content/9799b0a6cab8087d6fc324e6c1a5a5b76554abbeb9a2e5a7a695d2e56a7f5046.svg"> | Throw a total of 500 Orb into The Void |
+| Comet | <img src="/assets/orb-void/comet.svg" href="https://cdn.discordapp.com/assets/content/e561cba47eeeae23469bc98813068d84a655188de455287b5f903bef075303c8.svg"> | Throw a total of 1,000 Orb into The Void |
+| Aurora | <img src="/assets/orb-void/aurora.svg" href="https://cdn.discordapp.com/assets/content/c391143eb1a59bf70f0ecb84aef3c14f1f33453ecf48ea32d4017162ba90d457.svg"> | Throw a total of 5,000 Orb into The Void |
+| Protostar | <img src="/assets/orb-void/protostar.svg" href="https://cdn.discordapp.com/assets/content/931ecbd50f06c41df5e34873c223e05cd9663a9520081905a51c3cd3ca3c970b.svg"> | Throw a total of 10,000 Orb into The Void |
+| Supergiant | <img src="/assets/orb-void/supergiant.svg" href="https://cdn.discordapp.com/assets/content/113d215a211f126aa0438e82a2f63337d41bcabf39d2f779ae64f4fe234e3d2a.svg"> | Throw a total of 30,000 Orb into The Void |
+| Nebula | <img src="/assets/orb-void/nebula.svg" href="https://cdn.discordapp.com/assets/content/7740cdb7e58cf441911630d0e4c3988e0d85b52a7a8d7e2f4f178ca6e3f5a340.svg"> | Throw a total of 100,000 Orb into The Void |
+| Magnetar | <img src="/assets/orb-void/magnetar.svg" href="https://cdn.discordapp.com/assets/content/d84a2cdc598b3172bf9bc18d16a566bc3cd7b3d0b5b7dcf981ffaf63e0e08870.svg"> | Throw a total of 200,000 Orb into The Void |
+| Supernova | <img src="/assets/orb-void/supernova.svg" href="https://cdn.discordapp.com/assets/content/6cccf2813576e5fd4be7e11bfd388377aac44b6925cb1237c7c546f91782eb83.svg"> | Throw a total of 350,000 Orb into The Void |
+| Quasar | <img src="/assets/orb-void/quasar.svg" href="https://cdn.discordapp.com/assets/content/9da857d5fcba3c98fc10ac51f5be43bb6f8a33e6738d3739568c4e1f15498a6d.svg"> | Throw a total of 500,000+ Orb into The Void |
 
 ## Nitro Subscription Tiers  
 
